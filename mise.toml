@@ -18,3 +18,11 @@ run = "rm -r .venv"
 [tasks.inst]
 description = "💾 Install Python dependencies (dev, test, doc, etc.) via uv"
 run = "uv sync --all-extras"
+
+[tasks.app]
+description = "🚀 Run Streamlit app locally"
+run = ".venv/bin/streamlit run app.py"
+
+[tasks.test]
+description = "🧪 Run tests with pytest"
+run = ".venv/bin/pytest tests"
